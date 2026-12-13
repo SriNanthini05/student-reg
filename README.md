@@ -1,6 +1,18 @@
-&#x20;\<p align="center">   \<h1 align="center">🎓 Student Registration System\</h1>   \<p align="center">     A Web-Based Student Management Application     \<br>     Developed using PHP, Laravel and MySQL   \</p> \</p>
+ <p align="center">
+  <h1 align="center">🎓 Student Registration System</h1>
+  <p align="center">
+    A Web-Based Student Management Application
+    <br>
+    Developed using PHP, Laravel and MySQL
+  </p>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/PHP-8.5-blue?logo=php](https://img.shields.io/badge/PHP-8.5-blue?logo=php)" alt="PHP">   \<img src="[https://img.shields.io/badge/Laravel-13-red?logo=laravel](https://img.shields.io/badge/Laravel-13-red?logo=laravel)" alt="Laravel">   \<img src="[https://img.shields.io/badge/MySQL-Database-blue?logo=mysql](https://img.shields.io/badge/MySQL-Database-blue?logo=mysql)" alt="MySQL">   \<img src="[https://img.shields.io/badge/CRUD-Operations-green](https://img.shields.io/badge/CRUD-Operations-green)" alt="CRUD"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-8.5-blue?logo=php" alt="PHP">
+  <img src="https://img.shields.io/badge/Laravel-13-red?logo=laravel" alt="Laravel">
+  <img src="https://img.shields.io/badge/MySQL-Database-blue?logo=mysql" alt="MySQL">
+  <img src="https://img.shields.io/badge/CRUD-Operations-green" alt="CRUD">
+</p>
 
 ---
 
@@ -23,33 +35,33 @@ The project demonstrates the implementation of CRUD operations, database connect
 
 ## 🛠️ Technologies Used
 
-| Technology   | Purpose                   |
-| ------------ | ------------------------- |
-| PHP          | Backend Programming       |
-| Laravel 13   | PHP Framework             |
-| MySQL        | Database Management       |
-| HTML         | Web Page Structure        |
-| CSS          | Styling                   |
-| JavaScript   | Client-Side Functionality |
-| Git & GitHub | Version Control           |
+| Technology | Purpose |
+|---|---|
+| PHP | Backend Programming |
+| Laravel 13 | PHP Framework |
+| MySQL | Database Management |
+| HTML | Web Page Structure |
+| CSS | Styling |
+| JavaScript | Client-Side Functionality |
+| Git & GitHub | Version Control |
 
 ## 📸 Project Screenshots
 
 ### 1. Student Registration Form
 
-\<img src="project%20screenshots/Student%20Registration%20Form.png" alt="Student Registration Form" width="100%">
+<img src="project%20screenshots/Student%20Registration%20Form.png" alt="Student Registration Form" width="100%">
 
 ### 2. Registered Student List
 
-\<img src="project%20screenshots/Registered%20Student%20list.png" alt="Registered Student List" width="100%">
+<img src="project%20screenshots/Registered%20Student%20list.png" alt="Registered Student List" width="100%">
 
 ### 3. Edit Student Details
 
-\<img src="project%20screenshots/Edit%20Student%20List.png" alt="Edit Student Details" width="100%">
+<img src="project%20screenshots/Edit%20Student%20List.png" alt="Edit Student Details" width="100%">
 
 ### 4. Delete Student
 
-\<img src="project%20screenshots/Delete%20Student%20List.png" alt="Delete Student" width="100%">
+<img src="project%20screenshots/Delete%20Student%20List.png" alt="Delete Student" width="100%">
 
 ## ⚙️ Installation and Setup
 
@@ -103,7 +115,7 @@ php artisan serve
 
 ### 9. Open in Browser
 
-Visit the following URL:
+Visit:
 
 ```text
 http://127.0.0.1:8000
@@ -124,6 +136,6 @@ http://127.0.0.1:8000
 
 ---
 
-\<p align="center">
-&#x20; \<b>Developed with Laravel and MySQL ❤️\</b>
-\</p>
+<p align="center">
+  <b>Developed with Laravel and MySQL ❤️</b>
+</p>
